@@ -17,6 +17,10 @@ Aplicație nativă pentru Mac (Intel și Apple Silicon) care scoate poze clare d
 
 Ghidul complet de folosire, în română: [CITESTE.md](CITESTE.md).
 
+## Instalare
+
+Descarcă `FramePick-x.y.z.dmg` din [Releases](https://github.com/sangerica/FramePick/releases), deschide-l și trage FramePick în Applications. La prima pornire: click dreapta pe aplicație → Deschide → Deschide. Dacă macOS tot nu o lasă: Setări sistem → Confidențialitate și securitate → „Deschide oricum”. Întreabă pentru că aplicația nu e semnată cu un certificat Apple plătit. Installer-ul include și Real-ESRGAN pentru superscale (vezi [THIRD-PARTY.md](THIRD-PARTY.md)).
+
 ## Compilare
 
 Ai nevoie de Command Line Tools for Xcode (`xcode-select --install`), macOS 13 sau mai nou.
@@ -25,7 +29,7 @@ Ai nevoie de Command Line Tools for Xcode (`xcode-select --install`), macOS 13 s
 ./build.sh
 ```
 
-Rezultatul e `build/FramePick.app` (universal: x86_64 + arm64).
+Rezultatul e `build/FramePick.app` (universal: x86_64 + arm64). Installer-ul `.dmg` îl faci cu `./make-installer.sh`.
 
 ## Superscale AI (opțional)
 
